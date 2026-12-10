@@ -1,0 +1,5 @@
+pipeline_name,expected_records,actual_records,missing_records,completeness_percentage
+orders_pipeline,100000,97683,2317,97.68
+inventory_pipeline,100000,98313,1687,98.31
+customer_pipeline,100000,98894,1106,98.89
+payments_pipeline,100000,98942,1058,98.94

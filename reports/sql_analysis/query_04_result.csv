@@ -1,0 +1,5 @@
+pipeline_name,average_duration_seconds,maximum_duration_seconds,minimum_duration_seconds
+payments_pipeline,514.85,896,30
+orders_pipeline,466.69,896,34
+inventory_pipeline,464.79,894,37
+customer_pipeline,440.21,889,41

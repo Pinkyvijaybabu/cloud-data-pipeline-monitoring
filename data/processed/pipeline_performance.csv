@@ -1,0 +1,5 @@
+pipeline_name,total_runs,successful_runs,failed_runs,expected_records,actual_records,missing_records,average_duration,success_rate,completeness_rate
+customer_pipeline,100,86,8,100000,98894,1106,440.21,86.0,98.89
+inventory_pipeline,100,87,7,100000,98313,1687,464.79,87.0,98.31
+orders_pipeline,100,89,8,100000,97683,2317,466.69,89.0,97.68
+payments_pipeline,100,81,11,100000,98942,1058,514.85,81.0,98.94

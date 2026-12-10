@@ -1,0 +1,5 @@
+pipeline_name,invalid_transaction_count,lowest_transaction_amount
+customer_pipeline,11,-999.0
+inventory_pipeline,8,-999.0
+orders_pipeline,6,-999.0
+payments_pipeline,5,-999.0

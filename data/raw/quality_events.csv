@@ -1,0 +1,5 @@
+event_id,pipeline_name,check_name,issue_type,affected_records,severity,detected_at
+QUALITY_1,multiple_pipelines,Duplicate Record Check,DUPLICATE_RECORDS,40,HIGH,2026-11-30 12:00:00+00:00
+QUALITY_2,multiple_pipelines,Missing Customer ID Check,MISSING_VALUES,81,HIGH,2026-11-30 12:00:00+00:00
+QUALITY_3,multiple_pipelines,Invalid Transaction Amount Check,INVALID_VALUES,30,CRITICAL,2026-11-30 12:00:00+00:00
+QUALITY_4,multiple_pipelines,Unexpected Schema Column Check,SCHEMA_CHANGE,4040,CRITICAL,2026-11-30 12:00:00+00:00

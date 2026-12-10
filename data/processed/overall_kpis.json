@@ -1,0 +1,16 @@
+{
+    "total_pipeline_runs": 400,
+    "successful_runs": 343,
+    "failed_runs": 34,
+    "warning_runs": 23,
+    "pipeline_success_rate": 85.75,
+    "total_expected_records": 400000,
+    "total_actual_records": 393832,
+    "total_missing_records": 6168,
+    "record_completeness_rate": 98.46,
+    "average_duration_seconds": 471.64,
+    "total_validation_issues": 215,
+    "critical_issues": 37,
+    "high_issues": 40,
+    "medium_issues": 138
+}

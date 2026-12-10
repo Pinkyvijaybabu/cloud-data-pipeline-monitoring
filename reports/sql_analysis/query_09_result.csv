@@ -1,0 +1,5 @@
+pipeline_name,missing_customer_records
+orders_pipeline,24
+payments_pipeline,20
+customer_pipeline,19
+inventory_pipeline,18

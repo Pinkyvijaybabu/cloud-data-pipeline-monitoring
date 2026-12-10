@@ -1,0 +1,13 @@
+pipeline_name,status,run_count,status_percentage
+customer_pipeline,SUCCESS,86,86.0
+customer_pipeline,FAILED,8,8.0
+customer_pipeline,WARNING,6,6.0
+inventory_pipeline,SUCCESS,87,87.0
+inventory_pipeline,FAILED,7,7.0
+inventory_pipeline,WARNING,6,6.0
+orders_pipeline,SUCCESS,89,89.0
+orders_pipeline,FAILED,8,8.0
+orders_pipeline,WARNING,3,3.0
+payments_pipeline,SUCCESS,81,81.0
+payments_pipeline,FAILED,11,11.0
+payments_pipeline,WARNING,8,8.0

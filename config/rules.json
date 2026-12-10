@@ -1,0 +1,30 @@
+
+{
+    "thresholds": {
+        "max_pipeline_duration_seconds": 600,
+        "minimum_completeness_rate": 98.0,
+        "maximum_failure_rate": 5.0
+    },
+    "validation": {
+        "check_missing_values": true,
+        "check_duplicate_records": true,
+        "check_invalid_values": true,
+        "check_schema_changes": true,
+        "check_pipeline_failures": true,
+        "check_missing_records": true,
+        "check_pipeline_delays": true,
+        "check_completeness_rate": true,
+        "check_failure_rate": true
+    },
+    "severity": {
+        "missing_values": "HIGH",
+        "duplicate_records": "HIGH",
+        "invalid_values": "CRITICAL",
+        "schema_changes": "CRITICAL",
+        "pipeline_failures": "CRITICAL",
+        "missing_records": "HIGH",
+        "pipeline_delays": "MEDIUM",
+        "completeness_rate": "HIGH",
+        "failure_rate": "CRITICAL"
+    }
+}

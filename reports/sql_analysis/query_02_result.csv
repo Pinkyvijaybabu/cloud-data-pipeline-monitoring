@@ -1,0 +1,5 @@
+pipeline_name,total_runs,successful_runs,failed_runs,success_rate
+payments_pipeline,100,81,11,81.0
+customer_pipeline,100,86,8,86.0
+inventory_pipeline,100,87,7,87.0
+orders_pipeline,100,89,8,89.0

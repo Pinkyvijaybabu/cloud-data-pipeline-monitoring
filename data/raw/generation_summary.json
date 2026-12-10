@@ -1,0 +1,16 @@
+{
+    "project": "Cloud Data Pipeline Monitoring",
+    "generated_at": "2026-11-30T12:00:00+00:00",
+    "business_records": 4040,
+    "pipeline_runs": 400,
+    "quality_events": 4,
+    "pipelines": [
+        "customer_pipeline",
+        "orders_pipeline",
+        "payments_pipeline",
+        "inventory_pipeline"
+    ],
+    "duplicate_records": 40,
+    "missing_customer_ids": 81,
+    "invalid_amounts": 30
+}

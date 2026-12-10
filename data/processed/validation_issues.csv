@@ -1,0 +1,216 @@
+pipeline_name,check_name,issue_type,affected_records,severity,description,detected_at
+multiple_pipelines,Missing Value Check,MISSING_VALUES,81,HIGH,customer_id contains 81 missing values,2026-11-30T19:04:35.696456+00:00
+multiple_pipelines,Duplicate Record Check,DUPLICATE_RECORDS,40,HIGH,Duplicate record IDs detected,2026-11-30T19:04:35.705968+00:00
+multiple_pipelines,Transaction Amount Validation,INVALID_VALUES,30,CRITICAL,Negative transaction amounts detected,2026-11-30T19:04:35.705968+00:00
+multiple_pipelines,Schema Validation,SCHEMA_CHANGE,1,CRITICAL,Unexpected columns: ['unexpected_column'],2026-11-30T19:04:35.705968+00:00
+customer_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run customer_pipeline_run_7 failed,2026-11-30T19:04:35.711472+00:00
+customer_pipeline,Record Count Check,MISSING_RECORDS,76,HIGH,Missing records in run customer_pipeline_run_7,2026-11-30T19:04:35.711472+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_9 exceeded 600 seconds,2026-11-30T19:04:35.711472+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_10 exceeded 600 seconds,2026-11-30T19:04:35.711472+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_12 exceeded 600 seconds,2026-11-30T19:04:35.711472+00:00
+customer_pipeline,Record Count Check,MISSING_RECORDS,219,HIGH,Missing records in run customer_pipeline_run_13,2026-11-30T19:04:35.713987+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_14 exceeded 600 seconds,2026-11-30T19:04:35.713987+00:00
+customer_pipeline,Record Count Check,MISSING_RECORDS,15,HIGH,Missing records in run customer_pipeline_run_15,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_18 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_23 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_24 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_26 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_28 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_29 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_30 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run customer_pipeline_run_31 failed,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_32 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_33 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_34 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_35 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run customer_pipeline_run_37 failed,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run customer_pipeline_run_38 failed,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_40 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Record Count Check,MISSING_RECORDS,263,HIGH,Missing records in run customer_pipeline_run_41,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_44 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_48 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_50 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_55 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run customer_pipeline_run_56 failed,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run customer_pipeline_run_63 failed,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_65 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run customer_pipeline_run_67 failed,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_68 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Record Count Check,MISSING_RECORDS,164,HIGH,Missing records in run customer_pipeline_run_74,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Record Count Check,MISSING_RECORDS,7,HIGH,Missing records in run customer_pipeline_run_75,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_75 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run customer_pipeline_run_77 failed,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_79 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_83 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_88 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Record Count Check,MISSING_RECORDS,296,HIGH,Missing records in run customer_pipeline_run_90,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_95 exceeded 600 seconds,2026-11-30T19:04:35.714563+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_96 exceeded 600 seconds,2026-11-30T19:04:35.728064+00:00
+customer_pipeline,Record Count Check,MISSING_RECORDS,66,HIGH,Missing records in run customer_pipeline_run_97,2026-11-30T19:04:35.728064+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_97 exceeded 600 seconds,2026-11-30T19:04:35.728064+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_99 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+customer_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run customer_pipeline_run_100 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_1 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_2 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,218,HIGH,Missing records in run orders_pipeline_run_3,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run orders_pipeline_run_4 failed,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_5 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_7 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_9 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run orders_pipeline_run_12 failed,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_16 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run orders_pipeline_run_17 failed,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,276,HIGH,Missing records in run orders_pipeline_run_22,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_23 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,294,HIGH,Missing records in run orders_pipeline_run_26,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_30 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_32 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_34 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_37 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_43 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_44 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,297,HIGH,Missing records in run orders_pipeline_run_45,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,240,HIGH,Missing records in run orders_pipeline_run_50,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_53 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_54 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_56 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_59 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run orders_pipeline_run_63 failed,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,240,HIGH,Missing records in run orders_pipeline_run_63,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_63 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_64 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run orders_pipeline_run_65 failed,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_67 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,293,HIGH,Missing records in run orders_pipeline_run_68,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_69 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_71 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_72 exceeded 600 seconds,2026-11-30T19:04:35.731295+00:00
+orders_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run orders_pipeline_run_74 failed,2026-11-30T19:04:35.743812+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,83,HIGH,Missing records in run orders_pipeline_run_75,2026-11-30T19:04:35.744888+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_80 exceeded 600 seconds,2026-11-30T19:04:35.744888+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,195,HIGH,Missing records in run orders_pipeline_run_81,2026-11-30T19:04:35.744888+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_81 exceeded 600 seconds,2026-11-30T19:04:35.744888+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_83 exceeded 600 seconds,2026-11-30T19:04:35.744888+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_88 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_90 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_91 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,75,HIGH,Missing records in run orders_pipeline_run_92,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_92 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Record Count Check,MISSING_RECORDS,106,HIGH,Missing records in run orders_pipeline_run_93,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run orders_pipeline_run_95 failed,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_95 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run orders_pipeline_run_99 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+orders_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run orders_pipeline_run_100 failed,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Record Count Check,MISSING_RECORDS,3,HIGH,Missing records in run payments_pipeline_run_1,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_6 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_8 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_10 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_11 failed,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_11 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_12 failed,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_12 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Record Count Check,MISSING_RECORDS,151,HIGH,Missing records in run payments_pipeline_run_14,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_14 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_17 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_19 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Record Count Check,MISSING_RECORDS,112,HIGH,Missing records in run payments_pipeline_run_24,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_24 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_27 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_28 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_30 failed,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_35 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_38 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_41 failed,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_41 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_43 failed,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_43 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_45 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_47 failed,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_47 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_53 failed,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Record Count Check,MISSING_RECORDS,75,HIGH,Missing records in run payments_pipeline_run_55,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_55 exceeded 600 seconds,2026-11-30T19:04:35.747317+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_56 failed,2026-11-30T19:04:35.759826+00:00
+payments_pipeline,Record Count Check,MISSING_RECORDS,175,HIGH,Missing records in run payments_pipeline_run_56,2026-11-30T19:04:35.759826+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_56 exceeded 600 seconds,2026-11-30T19:04:35.759826+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_59 exceeded 600 seconds,2026-11-30T19:04:35.759826+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_60 exceeded 600 seconds,2026-11-30T19:04:35.759826+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_63 exceeded 600 seconds,2026-11-30T19:04:35.761422+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_64 exceeded 600 seconds,2026-11-30T19:04:35.761422+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_65 exceeded 600 seconds,2026-11-30T19:04:35.761422+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_68 exceeded 600 seconds,2026-11-30T19:04:35.761422+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_69 exceeded 600 seconds,2026-11-30T19:04:35.761422+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_71 exceeded 600 seconds,2026-11-30T19:04:35.761422+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_72 exceeded 600 seconds,2026-11-30T19:04:35.761422+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_73 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_75 failed,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_75 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_78 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_80 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Record Count Check,MISSING_RECORDS,293,HIGH,Missing records in run payments_pipeline_run_85,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_85 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_87 failed,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run payments_pipeline_run_88 failed,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_88 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_89 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_92 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_94 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_96 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Record Count Check,MISSING_RECORDS,103,HIGH,Missing records in run payments_pipeline_run_97,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_97 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_98 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Record Count Check,MISSING_RECORDS,146,HIGH,Missing records in run payments_pipeline_run_99,2026-11-30T19:04:35.763485+00:00
+payments_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run payments_pipeline_run_99 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_3 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,172,HIGH,Missing records in run inventory_pipeline_run_4,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_5 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run inventory_pipeline_run_7 failed,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_8 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_16 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,70,HIGH,Missing records in run inventory_pipeline_run_17,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run inventory_pipeline_run_19 failed,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_19 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_21 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run inventory_pipeline_run_22 failed,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,206,HIGH,Missing records in run inventory_pipeline_run_25,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_28 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_31 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_33 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run inventory_pipeline_run_35 failed,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,258,HIGH,Missing records in run inventory_pipeline_run_38,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run inventory_pipeline_run_41 failed,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_41 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_47 exceeded 600 seconds,2026-11-30T19:04:35.763485+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_50 exceeded 600 seconds,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_52 exceeded 600 seconds,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run inventory_pipeline_run_54 failed,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_57 exceeded 600 seconds,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_58 exceeded 600 seconds,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_59 exceeded 600 seconds,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,27,HIGH,Missing records in run inventory_pipeline_run_62,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_62 exceeded 600 seconds,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_64 exceeded 600 seconds,2026-11-30T19:04:35.775497+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_65 exceeded 600 seconds,2026-11-30T19:04:35.778345+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_67 exceeded 600 seconds,2026-11-30T19:04:35.778345+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_69 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Pipeline Execution Check,PIPELINE_FAILURE,1,CRITICAL,Pipeline run inventory_pipeline_run_70 failed,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_72 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,296,HIGH,Missing records in run inventory_pipeline_run_76,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_77 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,289,HIGH,Missing records in run inventory_pipeline_run_79,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_79 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_80 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_82 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,70,HIGH,Missing records in run inventory_pipeline_run_83,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,257,HIGH,Missing records in run inventory_pipeline_run_84,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_84 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,36,HIGH,Missing records in run inventory_pipeline_run_85,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_85 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Record Count Check,MISSING_RECORDS,6,HIGH,Missing records in run inventory_pipeline_run_87,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_87 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_91 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_92 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_94 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_96 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+inventory_pipeline,Execution Duration Check,PIPELINE_DELAY,1,MEDIUM,Run inventory_pipeline_run_99 exceeded 600 seconds,2026-11-30T19:04:35.779157+00:00
+all_pipelines,Pipeline Failure Rate Monitoring,HIGH_FAILURE_RATE,34,CRITICAL,"Failure rate is 8.50%, above the allowed 5.00%",2026-11-30T19:04:35.811621+00:00
